@@ -1,7 +1,5 @@
 # Simple-To-Do-List
 
-Simple To-Do List
-
 A command-line task management application developed in Python that helps users organize and track their tasks efficiently. Created by Ethan Chen
 
 #Features:
